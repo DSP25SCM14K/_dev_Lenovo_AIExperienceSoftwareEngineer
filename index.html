@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Dev Kumar - AI Experience Software Engineer portfolio for Android, Windows, LLM streaming, agent workflows, client performance, async state, and cross-device AI products."
+    />
+    <title>Dev Kumar | AI Experience Software Engineer</title>
+    <link rel="preload" href="./assets/ai-experience-hero.png" as="image" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="signal-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span>Dev Kumar</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#craft">Craft</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img src="./assets/ai-experience-hero.png" alt="" />
+          <div class="scan-layer"></div>
+        </div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow">AI Experience Software Engineer</p>
+          <h1>Client AI that feels instant, useful, and beautifully integrated.</h1>
+          <p class="hero-copy">
+            I build production AI experiences across Android, Windows, and cross-device surfaces -
+            connecting streaming LLMs, agent workflows, async state, and performance-tuned UI into
+            product moments people can trust.
+          </p>
+
+          <div class="dynamic-line" aria-live="polite">
+            <span class="line-label">Engineering focus</span>
+            <span id="dynamic-text"></span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button button-secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+
+        <div class="hero-metrics reveal" aria-label="Selected AI experience impact">
+          <article>
+            <span class="metric-value" data-count="800">0</span>
+            <span class="metric-suffix">ms</span>
+            <span class="metric-label">perceived latency target reached</span>
+          </article>
+          <article>
+            <span class="metric-value" data-count="60">0</span>
+            <span class="metric-suffix">fps</span>
+            <span class="metric-label">responsive mobile AI interactions</span>
+          </article>
+          <article>
+            <span class="metric-value" data-count="99.9">0</span>
+            <span class="metric-suffix">%</span>
+            <span class="metric-label">uptime for AI features</span>
+          </article>
+          <article>
+            <span class="metric-value" data-count="40">0</span>
+            <span class="metric-suffix">K+</span>
+            <span class="metric-label">client-app users served</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section craft-section reveal" id="craft">
+        <div class="section-heading">
+          <p class="eyebrow">Product Craft</p>
+          <h2>Good AI software is felt in the first second: fast tokens, stable state, clean UI, and no wasted motion.</h2>
+        </div>
+
+        <div class="craft-grid">
+          <article class="craft-card">
+            <span class="card-index">01</span>
+            <h3>Streaming first</h3>
+            <p>Server-sent events, WebSockets, token-by-token rendering, and graceful partial states keep long-running intelligence from feeling slow.</p>
+          </article>
+          <article class="craft-card">
+            <span class="card-index">02</span>
+            <h3>Device aware</h3>
+            <p>Lifecycle, memory, background work, battery, rendering, and jank budgets are treated as product requirements, not cleanup work.</p>
+          </article>
+          <article class="craft-card">
+            <span class="card-index">03</span>
+            <h3>Agent ready</h3>
+            <p>Tool calls, retrieval, planner state, permissions, and user-visible progress are designed as understandable flows across device and cloud.</p>
+          </article>
+          <article class="craft-card">
+            <span class="card-index">04</span>
+            <h3>Release reliable</h3>
+            <p>Unit tests, reviews, CI gates, telemetry, docs, and cross-functional iteration keep polished experiences shipping at product speed.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section diagram-section reveal" aria-labelledby="diagram-title">
+        <div class="section-heading">
+          <p class="eyebrow">Experience Diagram</p>
+          <h2 id="diagram-title">A cross-device AI experience loop from input to streaming UI to product learning.</h2>
+        </div>
+
+        <div class="diagram-shell">
+          <svg class="experience-diagram" viewBox="0 0 1160 600" role="img" aria-labelledby="svg-title svg-desc">
+            <title id="svg-title">Cross-device AI experience architecture</title>
+            <desc id="svg-desc">User intent flows into Android and Windows clients, streaming LLM orchestration, agent tools, on-device and cloud inference, telemetry, CI, and iterative product improvement.</desc>
+            <defs>
+              <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#38bdf8" />
+                <stop offset="45%" stop-color="#2dd4bf" />
+                <stop offset="74%" stop-color="#84cc16" />
+                <stop offset="100%" stop-color="#f59e0b" />
+              </linearGradient>
+              <filter id="softGlow">
+                <feGaussianBlur stdDeviation="4" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <g class="diagram-grid">
+              <path d="M56 82H1104M56 196H1104M56 310H1104M56 424H1104M56 538H1104" />
+              <path d="M158 46V556M332 46V556M506 46V556M680 46V556M854 46V556M1028 46V556" />
+            </g>
+
+            <g class="diagram-node node-intent">
+              <rect x="58" y="210" width="190" height="148" rx="18" />
+              <text x="153" y="256">User Intent</text>
+              <text x="153" y="292">Voice / text</text>
+              <text x="153" y="326">Context signals</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="316" y="84" width="224" height="138" rx="18" />
+              <text x="428" y="128">Android Client</text>
+              <text x="428" y="164">Kotlin / Compose</text>
+              <text x="428" y="196">Flow / lifecycle</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="316" y="378" width="224" height="138" rx="18" />
+              <text x="428" y="422">Windows Client</text>
+              <text x="428" y="458">C# / .NET</text>
+              <text x="428" y="490">WinUI / WPF</text>
+            </g>
+
+            <g class="diagram-node node-core">
+              <rect x="620" y="198" width="246" height="164" rx="22" />
+              <text x="743" y="244">Streaming AI UX</text>
+              <text x="743" y="282">SSE / WebSockets</text>
+              <text x="743" y="318">Incremental state</text>
+              <text x="743" y="348">Agent progress</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="918" y="74" width="190" height="126" rx="18" />
+              <text x="1013" y="118">Agent Tools</text>
+              <text x="1013" y="154">Actions</text>
+              <text x="1013" y="184">Retrieval</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="918" y="238" width="190" height="126" rx="18" />
+              <text x="1013" y="282">Hybrid AI</text>
+              <text x="1013" y="318">On-device</text>
+              <text x="1013" y="348">Cloud models</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="918" y="402" width="190" height="126" rx="18" />
+              <text x="1013" y="446">Telemetry</text>
+              <text x="1013" y="482">Quality</text>
+              <text x="1013" y="512">CI/CD</text>
+            </g>
+
+            <path class="flow-line" d="M248 284C284 284 284 153 316 153" />
+            <path class="flow-line" d="M248 284C284 284 284 447 316 447" />
+            <path class="flow-line" d="M540 153C600 153 568 280 620 280" />
+            <path class="flow-line" d="M540 447C600 447 568 280 620 280" />
+            <path class="flow-line" d="M866 280C902 280 886 137 918 137" />
+            <path class="flow-line" d="M866 280C900 280 884 301 918 301" />
+            <path class="flow-line" d="M866 280C904 280 884 465 918 465" />
+            <path class="flow-line feedback" d="M1013 402C1013 296 790 102 742 198" />
+
+            <circle class="pulse-dot dot-a" cx="316" cy="153" r="8" />
+            <circle class="pulse-dot dot-b" cx="620" cy="280" r="8" />
+            <circle class="pulse-dot dot-c" cx="918" cy="465" r="8" />
+          </svg>
+        </div>
+      </section>
+
+      <section class="section skills-section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Core Toolkit</p>
+          <h2>Built for AI products that move between mobile, desktop, backend services, and real-time model interaction.</h2>
+        </div>
+        <div class="skill-cloud" aria-label="Key skills">
+          <span>Android</span>
+          <span>Kotlin</span>
+          <span>Java</span>
+          <span>Jetpack Compose</span>
+          <span>Coroutines</span>
+          <span>Flow</span>
+          <span>StateFlow</span>
+          <span>Room</span>
+          <span>WorkManager</span>
+          <span>C#</span>
+          <span>.NET</span>
+          <span>WPF</span>
+          <span>WinUI</span>
+          <span>React Native</span>
+          <span>Swift basics</span>
+          <span>OpenAI APIs</span>
+          <span>LLM streaming</span>
+          <span>Server-Sent Events</span>
+          <span>WebSockets</span>
+          <span>Function calling</span>
+          <span>LangChain</span>
+          <span>LangGraph</span>
+          <span>RAG</span>
+          <span>Vector embeddings</span>
+          <span>MVVM</span>
+          <span>MVI</span>
+          <span>Repository Pattern</span>
+          <span>Hilt / Dagger</span>
+          <span>JUnit</span>
+          <span>Espresso</span>
+          <span>MockK</span>
+          <span>xUnit</span>
+          <span>GitHub Actions</span>
+          <span>Azure DevOps</span>
+          <span>Jenkins</span>
+          <span>FastAPI</span>
+          <span>Node.js</span>
+          <span>Docker</span>
+          <span>Kubernetes</span>
+        </div>
+      </section>
+
+      <section class="section experience-section reveal" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>AI client surfaces, mobile apps, Windows tools, agent workflows, and platform-quality engineering.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">Mar 2025 - Present</div>
+            <div class="timeline-body">
+              <h3>Software Engineer (AI Experience)</h3>
+              <p class="company">Sprouts AI | Chicago, IL</p>
+              <ul>
+                <li>Built production AI-powered user experiences integrating LLM streaming responses (OpenAI Responses API, server-sent events) into client surfaces - managing async state with reactive flows and incremental UI rendering for sub-800ms perceived latency on 1K+ daily interactions.</li>
+                <li>Implemented agent-based workflows orchestrating multi-step AI agents for candidate matching, scheduling, and ATS actions - translating product/UX requirements into modular, reusable Kotlin/Python components and shipping features on schedule via close cross-functional collaboration.</li>
+                <li>Optimized device-level performance and memory using profile-driven tuning, coroutine-based concurrency, and design patterns (Observer, Repository, MVVM) - eliminating UI jank and sustaining 99.9% uptime across consumer-facing AI features.</li>
+                <li>Upheld engineering excellence through unit tests, code reviews, technical documentation, and GitHub Actions CI/CD - improving release reliability and lifting deployment frequency to 5x/week with zero rollback incidents.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">Aug 2023 - Mar 2025</div>
+            <div class="timeline-body">
+              <h3>Software Engineer (Mobile / AI-Driven Client Apps)</h3>
+              <p class="company">Resilience Inc | Chicago, IL</p>
+              <ul>
+                <li>Built Selena, a React Native + Kotlin/Swift hybrid mobile application delivering cross-device social-emotional learning experiences - lifting student engagement 40% in user testing through performance-tuned rendering, async data flows, and accessibility-first interfaces.</li>
+                <li>Delivered client-side AI features integrating recommendation APIs and personalization signals - managing asynchronous state with Kotlin Coroutines/Flow patterns and maintaining 60fps responsiveness across mid-tier Android devices.</li>
+                <li>Implemented modular reusable components and MVVM-style architecture across mobile/web - improving page-load time 30% via lazy loading, code splitting, and memory-efficient data structures.</li>
+                <li>Strengthened release quality through unit tests (JUnit, Jest, Espresso), peer code reviews, and GitLab CI/Jenkins pipelines - partnering with product, UX, and QA in Agile sprints to ship polished consumer-facing features.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">Apr 2018 - Aug 2023</div>
+            <div class="timeline-body">
+              <h3>Software Engineer (Android / Windows Client Apps)</h3>
+              <p class="company">Tata Steel</p>
+              <ul>
+                <li>Architected and shipped native Android (Java/Kotlin) and Windows (.NET/C#) client applications digitizing Learning &amp; Development workflows across 5+ business domains - serving 40K+ users at 99.99% uptime and cutting manual training management time 60%.</li>
+                <li>Built modular, performance-optimized Android features with deep understanding of platform lifecycle, rendering pipelines, and memory-efficient design - applying multithreading and background-worker patterns for smooth UX across heterogeneous devices.</li>
+                <li>Led a 12-engineer cross-functional team driving Agile SDLC with Jenkins CI/CD, Gradle/MSBuild, and Git workflows - cutting production incidents 50% and mentoring engineers on design patterns, modular architecture, and platform best practices.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects-section reveal" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>AI apps, streaming agents, mobile clients, market systems, research, low-level systems, and product-ready demos.</h2>
+        </div>
+
+        <div class="project-toolbar" role="list" aria-label="Project filters">
+          <button class="filter-button is-active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="ai">AI</button>
+          <button class="filter-button" type="button" data-filter="client">Client</button>
+          <button class="filter-button" type="button" data-filter="data">Data</button>
+          <button class="filter-button" type="button" data-filter="systems">Systems</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-tags="ai client">
+            <div class="project-topline"><span>Consumer RAG</span><span>Live</span></div>
+            <h3>AskMyStore</h3>
+            <p>Full-stack consumer AI assistant with streaming chat UX, vector retrieval, and async state management over a retail catalog.</p>
+            <div class="project-links">
+              <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="ai client">
+            <div class="project-topline"><span>Streaming Agent</span><span>Python</span></div>
+            <h3>LangChain Chat with Search</h3>
+            <p>Conversational AI agent with real-time tool calling and streaming workflow patterns for incremental client-side rendering.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="client">
+            <div class="project-topline"><span>iOS Client</span><span>Swift</span></div>
+            <h3>Pitch Perfect</h3>
+            <p>Native iOS audio app demonstrating platform lifecycle handling, responsive UI, and multithreaded audio processing.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="client data">
+            <div class="project-topline"><span>Trading UX</span><span>Live</span></div>
+            <h3>TradeSentinel</h3>
+            <p>Financial insights application with polished dashboard flows, API-driven state, auth surfaces, and release-ready product interactions.</p>
+            <div class="project-links">
+              <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="data ai">
+            <div class="project-topline"><span>Streaming Data</span><span>Kafka</span></div>
+            <h3>Real-time Stock Market Analysis Pipeline</h3>
+            <p>Event-driven market data pipeline with real-time ingestion patterns that map cleanly to live AI/product telemetry streams.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="client">
+            <div class="project-topline"><span>Social App</span><span>MERN</span></div>
+            <h3>STRANGERS</h3>
+            <p>Full-stack social application with auth, posts, comments, chat, and follow graph across consumer-style interaction paths.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="ai data">
+            <div class="project-topline"><span>IEEE Research</span><span>Recsys</span></div>
+            <h3>Comparative Study of Movie Recommendation Systems</h3>
+            <p>Published IEEE work comparing collaborative, content-based, and hybrid recommendation systems with reproducible notebook code.</p>
+            <div class="project-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems data">
+            <div class="project-topline"><span>Market Feed</span><span>C/C++</span></div>
+            <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+            <p>Low-level multicast market-data feed handler focused on packet processing, latency, and systems-level correctness.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems">
+            <div class="project-topline"><span>Operating Systems</span><span>Kernel</span></div>
+            <h3>Experimental Operating System</h3>
+            <p>Systems project exploring process control, memory management, scheduling, and low-level execution mechanics.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems">
+            <div class="project-topline"><span>Linux</span><span>Driver</span></div>
+            <h3>Character Device Driver</h3>
+            <p>Linux character driver implementation focused on device interfaces, IO paths, and careful debugging at the kernel boundary.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems">
+            <div class="project-topline"><span>Architecture</span><span>Hardware</span></div>
+            <h3>16-Bit RISC Processor</h3>
+            <p>Computer architecture build covering datapath, control logic, and instruction execution fundamentals.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section credentials-section reveal">
+        <div class="credentials-panel">
+          <div>
+            <p class="eyebrow">Publication</p>
+            <h2>IEEE Recommendation Systems Paper</h2>
+            <p>Research grounding in personalization, ranking, and hybrid recommendation techniques for intelligent client experiences.</p>
+            <a class="inline-link" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Read paper</a>
+          </div>
+          <div>
+            <p class="eyebrow">Certificate</p>
+            <h2>Verified Credential</h2>
+            <p>A supporting professional credential shared with the portfolio materials.</p>
+            <a class="inline-link" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">View certificate</a>
+          </div>
+          <div>
+            <p class="eyebrow">Education</p>
+            <h2>Computer Science</h2>
+            <p>Illinois Institute of Technology - M.S., Computer Science</p>
+            <p>National Institute of Technology Calicut - B.Tech, Computer Science</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section reveal" id="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2>Let us build AI experiences that feel native to the device and natural to the user.</h2>
+          <p>
+            I bring client engineering, AI integration, real-time streaming UX, performance discipline, and release reliability to product teams building the next generation of intelligent software.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+          <a class="button button-secondary" href="tel:+13125328223">+1-312-532-8223</a>
+          <a class="button button-secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button button-secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Designed and built for Dev Kumar - streaming AI, client polish, and cross-device product reliability.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
